@@ -1,0 +1,9 @@
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;background:#0d0e11;color:#e9eaee}
+main{max-width:640px;margin:0 auto;padding:34px 21px 55px}
+header{display:flex;align-items:center;gap:13px;margin-bottom:21px}
+header img{height:55px}
+h1{font-size:28px;margin:0}
+h2{font-size:20px;margin:34px 0 8px}
+a{color:#4aa3ff}
+p,li{color:#c9cbd2}
+footer{margin-top:55px;font-size:14px;color:#8a8d96}
